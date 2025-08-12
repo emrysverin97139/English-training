@@ -1,0 +1,660 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. Tous droits réservés.
+
+Installez la dernière version de PowerShell pour de nouvelles fonctionnalités et améliorations ! https://aka.ms/PSWindows
+
+PS C:\Users\emrys\Downloads\Index.html> <!doctype html>
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 1
++ <!doctype html>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html> <html lang="fr">
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 1
++ <html lang="fr">
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html> <head>
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 1
++ <head>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>   <meta charset="utf-8" />
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 3
++   <meta charset="utf-8" />
++   ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>   <meta name="viewport" content="width=device-width,initial-scale=1" />
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 3
++   <meta name="viewport" content="width=device-width,initial-scale=1"  ...
++   ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>   <title>US English Trainer — Online (Web Speech)</title>
+Au caractère Ligne:1 : 50
++   <title>US English Trainer — Online (Web Speech)</title>
++                                                  ~
+L’opérateur « < » est réservé à une utilisation future.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : RedirectionNotSupported
+
+PS C:\Users\emrys\Downloads\Index.html>   <style>
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 3
++   <style>
++   ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>     :root{--bg:#f7f7fb;--card:#fff;--accent:#0ea5a4;--muted:#64748b}
+Au caractère Ligne:1 : 13
++     :root{--bg:#f7f7fb;--card:#fff;--accent:#0ea5a4;--muted:#64748b}
++             ~
+Expression manquante après l’opérateur unaire « -- ».
+Au caractère Ligne:1 : 13
++     :root{--bg:#f7f7fb;--card:#fff;--accent:#0ea5a4;--muted:#64748b}
++             ~~~~~~~~~~
+Jeton inattendu « bg:#f7f7fb » dans l’expression ou l’instruction.
+Au caractère Ligne:1 : 26
++     :root{--bg:#f7f7fb;--card:#fff;--accent:#0ea5a4;--muted:#64748b}
++                          ~
+Expression manquante après l’opérateur unaire « -- ».
+Au caractère Ligne:1 : 26
++     :root{--bg:#f7f7fb;--card:#fff;--accent:#0ea5a4;--muted:#64748b}
++                          ~~~~~~~~~
+Jeton inattendu « card:#fff » dans l’expression ou l’instruction.
+Au caractère Ligne:1 : 38
++     :root{--bg:#f7f7fb;--card:#fff;--accent:#0ea5a4;--muted:#64748b}
++                                      ~
+Expression manquante après l’opérateur unaire « -- ».
+Au caractère Ligne:1 : 38
++     :root{--bg:#f7f7fb;--card:#fff;--accent:#0ea5a4;--muted:#64748b}
++                                      ~~~~~~~~~~~~~~
+Jeton inattendu « accent:#0ea5a4 » dans l’expression ou l’instruction.
+Au caractère Ligne:1 : 55
++     :root{--bg:#f7f7fb;--card:#fff;--accent:#0ea5a4;--muted:#64748b}
++                                                       ~
+Expression manquante après l’opérateur unaire « -- ».
+Au caractère Ligne:1 : 55
++     :root{--bg:#f7f7fb;--card:#fff;--accent:#0ea5a4;--muted:#64748b}
++                                                       ~~~~~~~~~~~~~
+Jeton inattendu « muted:#64748b » dans l’expression ou l’instruction.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+
+PS C:\Users\emrys\Downloads\Index.html>     body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;background:var(--bg);color:#0f172a}
+Au caractère Ligne:1 : 31
++     body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helveti ...
++                               ~
+Argument manquant dans la liste de paramètres.
+Au caractère Ligne:1 : 45
++     body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helveti ...
++                                             ~
+Argument manquant dans la liste de paramètres.
+Au caractère Ligne:1 : 111
++ ... e UI,Roboto,"Helvetica Neue",Arial;margin:0;background:var(--bg);colo ...
++                                                                  ~
+Expression manquante après l’opérateur unaire « -- ».
+Au caractère Ligne:1 : 111
++ ... UI,Roboto,"Helvetica Neue",Arial;margin:0;background:var(--bg);color: ...
++                                                                ~~
+Jeton inattendu « bg » dans l’expression ou l’instruction.
+Au caractère Ligne:1 : 111
++ ... e UI,Roboto,"Helvetica Neue",Arial;margin:0;background:var(--bg);colo ...
++                                                                  ~
+Parenthèse fermante « ) » manquante dans l’expression.
+Au caractère Ligne:1 : 9
++     body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helveti ...
++         ~
+Accolade fermante « } » manquante dans le bloc d'instruction ou définition du type manquante.
+Au caractère Ligne:1 : 113
++ ... I,Roboto,"Helvetica Neue",Arial;margin:0;background:var(--bg);color:# ...
++                                                                 ~
+Jeton inattendu « ) » dans l’expression ou l’instruction.
+Au caractère Ligne:1 : 128
++ ... o,"Helvetica Neue",Arial;margin:0;background:var(--bg);color:#0f172a}
++                                                                         ~
+Jeton inattendu « } » dans l’expression ou l’instruction.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingArgument
+
+PS C:\Users\emrys\Downloads\Index.html>     .wrap{max-width:1000px;margin:22px auto;padding:18px}
+.wrap : Le terme «.wrap» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 5
++     .wrap{max-width:1000px;margin:22px auto;padding:18px}
++     ~~~~~
+    + CategoryInfo          : ObjectNotFound: (.wrap:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>     header{display:flex;align-items:center;gap:12px}
+header : Le terme «header» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 5
++     header{display:flex;align-items:center;gap:12px}
++     ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (header:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>     h1{margin:0;font-size:20px}
+h1 : Le terme «h1» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 5
++     h1{margin:0;font-size:20px}
++     ~~
+    + CategoryInfo          : ObjectNotFound: (h1:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>     .controls{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.controls : Le terme «.controls» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou
+programme exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès
+est correct et réessayez.
+Au caractère Ligne:1 : 5
++     .controls{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
++     ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.controls:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>     select,button,input{padding:8px 10px;border-radius:8px;border:1px solid #e2e8f0;background:#fff}
+>>     button.primary{background:var(--accent);color:#fff;border:none}
+Au caractère Ligne:1 : 11
++     select,button,input{padding:8px 10px;border-radius:8px;border:1px ...
++           ~
+Argument manquant dans la liste de paramètres.
+Au caractère Ligne:2 : 37
++     button.primary{background:var(--accent);color:#fff;border:none}
++                                     ~
+Expression manquante après l’opérateur unaire « -- ».
+Au caractère Ligne:2 : 37
++     button.primary{background:var(--accent);color:#fff;border:none}
++                                     ~~~~~~
+Jeton inattendu « accent » dans l’expression ou l’instruction.
+Au caractère Ligne:2 : 37
++     button.primary{background:var(--accent);color:#fff;border:none}
++                                     ~
+Parenthèse fermante « ) » manquante dans l’expression.
+Au caractère Ligne:2 : 19
++     button.primary{background:var(--accent);color:#fff;border:none}
++                   ~
+Accolade fermante « } » manquante dans le bloc d'instruction ou définition du type manquante.
+Au caractère Ligne:1 : 24
++     select,button,input{padding:8px 10px;border-radius:8px;border:1px ...
++                        ~
+Accolade fermante « } » manquante dans le bloc d'instruction ou définition du type manquante.
+Au caractère Ligne:2 : 43
++     button.primary{background:var(--accent);color:#fff;border:none}
++                                           ~
+Jeton inattendu « ) » dans l’expression ou l’instruction.
+Au caractère Ligne:2 : 67
++     button.primary{background:var(--accent);color:#fff;border:none}
++                                                                   ~
+Jeton inattendu « } » dans l’expression ou l’instruction.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingArgument
+
+PS C:\Users\emrys\Downloads\Index.html>     .board{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+Au caractère Ligne:1 : 29
++     .board{background:var(--card);padding:16px;border-radius:12px;box ...
++                             ~
+Expression manquante après l’opérateur unaire « -- ».
+Au caractère Ligne:1 : 29
++     .board{background:var(--card);padding:16px;border-radius:12px;box ...
++                             ~~~~
+Jeton inattendu « card » dans l’expression ou l’instruction.
+Au caractère Ligne:1 : 29
++     .board{background:var(--card);padding:16px;border-radius:12px;box ...
++                             ~
+Parenthèse fermante « ) » manquante dans l’expression.
+Au caractère Ligne:1 : 11
++     .board{background:var(--card);padding:16px;border-radius:12px;box ...
++           ~
+Accolade fermante « } » manquante dans le bloc d'instruction ou définition du type manquante.
+Au caractère Ligne:1 : 33
++     .board{background:var(--card);padding:16px;border-radius:12px;box ...
++                                 ~
+Jeton inattendu « ) » dans l’expression ou l’instruction.
+Au caractère Ligne:1 : 106
++ ... ding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
++                                                                         ~
+Jeton inattendu « } » dans l’expression ou l’instruction.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+
+PS C:\Users\emrys\Downloads\Index.html>     .phrases{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+
+.phrases : Le terme «.phrases» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou
+programme exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès
+est correct et réessayez.
+Au caractère Ligne:1 : 5
++     .phrases{display:grid;grid-template-columns:1fr 1fr;gap:8px;margi ...
++     ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (.phrases:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>     .phrase{padding:10px;border-radius:10px;border:1px solid #e6eef2;background:#fcfeff;display:flex;align-items:center;justify-content:space-between}
+>>     .small{font-size:13px;color:var(--muted)}
+Au caractère Ligne:2 : 39
++     .small{font-size:13px;color:var(--muted)}
++                                       ~
+Expression manquante après l’opérateur unaire « -- ».
+Au caractère Ligne:2 : 39
++     .small{font-size:13px;color:var(--muted)}
++                                       ~~~~~
+Jeton inattendu « muted » dans l’expression ou l’instruction.
+Au caractère Ligne:2 : 39
++     .small{font-size:13px;color:var(--muted)}
++                                       ~
+Parenthèse fermante « ) » manquante dans l’expression.
+Au caractère Ligne:2 : 11
++     .small{font-size:13px;color:var(--muted)}
++           ~
+Accolade fermante « } » manquante dans le bloc d'instruction ou définition du type manquante.
+Au caractère Ligne:1 : 12
++     .phrase{padding:10px;border-radius:10px;border:1px solid #e6eef2; ...
++            ~
+Accolade fermante « } » manquante dans le bloc d'instruction ou définition du type manquante.
+Au caractère Ligne:2 : 44
++     .small{font-size:13px;color:var(--muted)}
++                                            ~
+Jeton inattendu « ) » dans l’expression ou l’instruction.
+Au caractère Ligne:2 : 45
++     .small{font-size:13px;color:var(--muted)}
++                                             ~
+Jeton inattendu « } » dans l’expression ou l’instruction.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+
+PS C:\Users\emrys\Downloads\Index.html>     footer{margin-top:12px;color:var(--muted);font-size:13px}
+Au caractère Ligne:1 : 40
++     footer{margin-top:12px;color:var(--muted);font-size:13px}
++                                        ~
+Expression manquante après l’opérateur unaire « -- ».
+Au caractère Ligne:1 : 40
++     footer{margin-top:12px;color:var(--muted);font-size:13px}
++                                        ~~~~~
+Jeton inattendu « muted » dans l’expression ou l’instruction.
+Au caractère Ligne:1 : 40
++     footer{margin-top:12px;color:var(--muted);font-size:13px}
++                                        ~
+Parenthèse fermante « ) » manquante dans l’expression.
+Au caractère Ligne:1 : 11
++     footer{margin-top:12px;color:var(--muted);font-size:13px}
++           ~
+Accolade fermante « } » manquante dans le bloc d'instruction ou définition du type manquante.
+Au caractère Ligne:1 : 45
++     footer{margin-top:12px;color:var(--muted);font-size:13px}
++                                             ~
+Jeton inattendu « ) » dans l’expression ou l’instruction.
+Au caractère Ligne:1 : 61
++     footer{margin-top:12px;color:var(--muted);font-size:13px}
++                                                             ~
+Jeton inattendu « } » dans l’expression ou l’instruction.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+
+PS C:\Users\emrys\Downloads\Index.html>     @media(max-width:760px){.phrases{grid-template-columns:1fr}}
+Au caractère Ligne:1 : 11
++     @media(max-width:760px){.phrases{grid-template-columns:1fr}}
++           ~
+Jeton inattendu « ( » dans l’expression ou l’instruction.
+Au caractère Ligne:1 : 28
++     @media(max-width:760px){.phrases{grid-template-columns:1fr}}
++                            ~
+Jeton inattendu « { » dans l’expression ou l’instruction.
+Au caractère Ligne:1 : 5
++     @media(max-width:760px){.phrases{grid-template-columns:1fr}}
++     ~~~~~~
+Impossible d’utiliser l’opérateur de projection «@» pour référencer des variables dans une expression. «@media» ne
+peut être utilisé que comme argument d’une commande. Pour référencer des variables dans une expression, utilisez «
+$media».
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+
+PS C:\Users\emrys\Downloads\Index.html>   </style>
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 3
++   </style>
++   ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html> </head>
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 1
++ </head>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html> <body>
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 1
++ <body>
++ ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>   <div class="wrap">
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 3
++   <div class="wrap">
++   ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>     <header>
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 5
++     <header>
++     ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>       <h1>US English Trainer — Online</h1>
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 7
++       <h1>US English Trainer — Online</h1>
++       ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>     </header>
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 5
++     </header>
++     ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>
+PS C:\Users\emrys\Downloads\Index.html>     <div class="board">
+< : Le terme «<» n'est pas reconnu comme nom d'applet de commande, fonction, fichier de script ou programme
+exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, vérifiez que le chemin d'accès est correct
+et réessayez.
+Au caractère Ligne:1 : 5
++     <div class="board">
++     ~
+    + CategoryInfo          : ObjectNotFound: (<:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\emrys\Downloads\Index.html>       <p class="small">Cette page utilise la <strong>Web Speech API</strong> dunavigateur pour lire les phrases en voix anglaise (en-US) — pas besoin d'audio externe. Si ton navigateur/OS fournit des voix en-US (Chrome/Edge/macOS/Android), choisis-en une dans la liste. <em>Fonctionne en ligne — pas hors ligne.</em></p>
+>>
+>>       <div class="controls">
+>>         <label class="small">Voix :
+>>           <select id="voiceSelect"></select>
+>>         </label>
+>>
+>>         <label class="small">Accent preset :
+>>           <select id="accentPreset">
+>>             <option value="default">US Standard (par défaut)</option>
+>>             <option value="ny">New York (approx.)</option>
+>>             <option value="ca">California (approx.)</option>
+>>             <option value="southern">Southern (approx.)</option>
+>>           </select>
+>>         </label>
+>>
+>>         <button id="btnShuffle" class="primary">Shuffle & Play</button>
+>>         <button id="btnPlayCurrent">Play current</button>
+>>         <button id="btnShadow">Shadow mode</button>
+>>
+>>         <label class="small">Rate:
+>>           <input id="rate" type="range" min="0.8" max="1.2" step="0.05" value="1" />
+>>         </label>
+>>         <label class="small">Volume:
+>>           <input id="volume" type="range" min="0.3" max="1" step="0.05" value="1" />
+>>         </label>
+>>       </div>
+>>
+>>       <div id="phrasesList" class="phrases"></div>
+>>
+>>       <footer>
+>>         <p>Conseil : pour t'entraîner, utilise le mode <strong>Shadow</strong> et répète immédiatement après la voix. Si tu veux plus d'accents, installe des voix en-US sur ton système (macOS / Windows / Android).</p>
+>>       </footer>
+>>     </div>
+>>   </div>
+>>
+>> <script>
+>> /* ===== DATA: 100 phrases (50 slang + 50 common) ===== */
+>> const PHRASES = [
+>>   // 50 argot
+>>   {text:"What's up?", fr:"Salut, quoi de neuf ?"},
+>>   {text:"No worries.", fr:"Pas de problème."},
+>>   {text:"Dude", fr:"Mec, pote."},
+>>   {text:"Bro", fr:"Frérot."},
+>>   {text:"Chill", fr:"Se détendre / tranquille."},
+>>   {text:"Hang out", fr:"Traîner, passer du temps."},
+>>   {text:"That party was lit.", fr:"Cette fête était géniale."},
+>>   {text:"Sick!", fr:"Trop bien !"},
+>>   {text:"Dope shoes.", fr:"Des baskets stylées."},
+>>   {text:"I’m kinda tired.", fr:"Je suis un peu fatigué."},
+>>   {text:"I’m low-key excited.", fr:"Je suis discrètement excité."},
+>>   {text:"I’m high-key into that.", fr:"J’aime vraiment ça."},
+>>   {text:"You’re my fam.", fr:"Tu fais partie de ma famille (amis proches)."},
+>>   {text:"He’s flexing his car.", fr:"Il se la raconte avec sa voiture."},
+>>   {text:"She ghosted me.", fr:"Elle m'a ignoré/ghosté."},
+>>   {text:"We gotta bail.", fr:"On doit partir."},
+>>   {text:"That comeback was savage.", fr:"Cette répartie était cinglante."},
+>>   {text:"This is so cringe.", fr:"C'est tellement gênant."},
+>>   {text:"He’s the GOAT.", fr:"Il est le meilleur de tous les temps."},
+>>   {text:"That’s cap.", fr:"C’est un mensonge."},
+>>   {text:"No cap.", fr:"Sans mentir."},
+>>   {text:"Bet.", fr:"D'accord / Parfait."},
+>>   {text:"This pizza is fire.", fr:"Cette pizza est excellente."},
+>>   {text:"That movie was trash.", fr:"Ce film était nul."},
+>>   {text:"She slayed the show.", fr:"Elle a assuré la performance."},
+>>   {text:"I stan that band.", fr:"Je suis fan à fond de ce groupe."},
+>>   {text:"He’s so extra.", fr:"Il exagère beaucoup."},
+>>   {text:"Don’t be salty.", fr:"Ne sois pas amer/vexé."},
+>>   {text:"I was shook.", fr:"J'étais choqué."},
+>>   {text:"We’re tight.", fr:"Nous sommes très proches."},
+>>   {text:"Bummer.", fr:"Quelle déception."},
+>>   {text:"I hate adulting.", fr:"Je déteste faire des trucs d'adulte."},
+>>   {text:"She’s boujee.", fr:"Elle est prétentieuse / chic."},
+>>   {text:"Hit me up later.", fr:"Contacte-moi plus tard."},
+>>   {text:"Chilling with the squad.", fr:"Je traîne avec les potes."},
+>>   {text:"Stop throwing shade.", fr:"Arrête de critiquer subtilement."},
+>>   {text:"I have FOMO.", fr:"J'ai peur de rater quelque chose."},
+>>   {text:"Yikes.", fr:"Oups / Aïe."},
+>>   {text:"I’m dead (lol).", fr:"Je meurs de rire."},
+>>   {text:"Big glow up.", fr:"Grande transformation positive."},
+>>   {text:"Spill the tea.", fr:"Raconte le potin."},
+>>   {text:"Her outfit is snatched.", fr:"Sa tenue est parfaite."},
+>>   {text:"Main character energy.", fr:"Être la star de sa vie."},
+>>   {text:"We gotta hit the road.", fr:"On doit partir."},
+>>   {text:"I crashed early.", fr:"Je me suis endormi tôt."},
+>>   {text:"Let’s bounce.", fr:"Partons / On se casse."},
+>>   {text:"I need to catch some Z's.", fr:"J’ai besoin de dormir."},
+>>
+>>   // 50 common phrases
+>>   {text:"How are you doing?", fr:"Comment vas-tu ?"},
+>>   {text:"Could you help me, please?", fr:"Pourrais-tu m'aider, s'il te plaît ?"},
+>>   {text:"I don’t understand.", fr:"Je ne comprends pas."},
+>>   {text:"Can you repeat that?", fr:"Peux-tu répéter ?"},
+>>   {text:"Where is the nearest subway station?", fr:"Où est la station de métro la plus proche ?"},
+>>   {text:"I’m running late.", fr:"Je suis en retard."},
+>>   {text:"What do you recommend?", fr:"Que recommandes-tu ?"},
+>>   {text:"That sounds great.", fr:"Ça a l'air super."},
+>>   {text:"I’ll be right back.", fr:"Je reviens tout de suite."},
+>>   {text:"I didn’t catch your name.", fr:"Je n'ai pas entendu ton nom."},
+>>   {text:"Could I get the check, please?", fr:"L'addition, s'il vous plaît ?"},
+>>   {text:"I’m just browsing.", fr:"Je regarde seulement."},
+>>   {text:"Excuse me, where is the restroom?", fr:"Excusez-moi, où sont les toilettes ?"},
+>>   {text:"Do you have any plans for the weekend?", fr:"As-tu des plans pour le week-end ?"},
+>>   {text:"I’d like a coffee to go.", fr:"Je voudrais un café à emporter."},
+>>   {text:"How much does this cost?", fr:"Ça coûte combien ?"},
+>>   {text:"I agree with you.", fr:"Je suis d'accord avec toi."},
+>>   {text:"Could you speak more slowly?", fr:"Peux-tu parler plus lentement ?"},
+>>   {text:"I’m learning English.", fr:"J'apprends l'anglais."},
+>>   {text:"Nice to meet you.", fr:"Enchanté."},
+>>   {text:"I have a reservation.", fr:"J'ai une réservation."},
+>>   {text:"Do you accept cards?", fr:"Acceptez-vous les cartes ?"},
+>>   {text:"I’m allergic to nuts.", fr:"Je suis allergique aux noix."},
+>>   {text:"Can I try this on?", fr:"Puis-je l'essayer ?"},
+>>   {text:"Where can I buy a sim card?", fr:"Où puis-je acheter une carte SIM ?"},
+>>   {text:"I need directions.", fr:"J'ai besoin d'itinéraire."},
+>>   {text:"What time does it open?", fr:"À quelle heure ça ouvre ?"},
+>>   {text:"I’m looking forward to it.", fr:"J'ai hâte."},
+>>   {text:"Could you recommend a good restaurant?", fr:"Peux-tu recommander un bon restaurant ?"},
+>>   {text:"I’d like to make a phone call.", fr:"J'aimerais passer un appel."},
+>>   {text:"Do you speak English?", fr:"Parles-tu anglais ?"},
+>>   {text:"I’m sorry for the inconvenience.", fr:"Désolé pour le dérangement."},
+>>   {text:"What’s the Wi-Fi password?", fr:"Quel est le mot de passe Wi-Fi ?"},
+>>   {text:"Can I have a glass of water?", fr:"Puis-je avoir un verre d'eau ?"},
+>>   {text:"Is service included?", fr:"Le service est-il inclus ?"},
+>>   {text:"I’d like to check out, please.", fr:"Je voudrais régler et partir, s'il vous plaît."},
+>>   {text:"I think there’s a mistake.", fr:"Je pense qu'il y a une erreur."},
+>>   {text:"Can you recommend a nearby hotel?", fr:"Peux-tu recommander un hôtel proche ?"},
+>>   {text:"I prefer cash.", fr:"Je préfère payer en espèces."},
+>>   {text:"Could you show me on the map?", fr:"Peux-tu me montrer sur la carte ?"},
+>>   {text:"What does this word mean?", fr:"Que signifie ce mot ?"},
+>>   {text:"I’ll take it.", fr:"Je le prends."},
+>>   {text:"I’m feeling under the weather.", fr:"Je ne me sens pas bien."},
+>>   {text:"Please call me back.", fr:"Rappelez-moi, s'il vous plaît."},
+>>   {text:"I’ll meet you there.", fr:"Je te rejoins là-bas."},
+>>   {text:"That was very helpful.", fr:"C'était très utile."},
+>>   {text:"Can you recommend something cheap?", fr:"Peux-tu recommander quelque chose pas cher ?"}
+>> ];
+>>
+>> /* ===== UI population ===== */
+>> const phrasesList = document.getElementById('phrasesList');
+>> const voiceSelect = document.getElementById('voiceSelect');
+>> const accentPreset = document.getElementById('accentPreset');
+>> const btnShuffle = document.getElementById('btnShuffle');
+>> const btnPlayCurrent = document.getElementById('btnPlayCurrent');
+>> const btnShadow = document.getElementById('btnShadow');
+>> const rateControl = document.getElementById('rate');
+>> const volumeControl = document.getElementById('volume');
+>>
+>> let voices = [];
+>> let currentIndex = 0;
+>> let shadowing = false;
+>>
+>> function makeCard(p,i){
+>>   const el = document.createElement('div'); el.className='phrase';
+>>   el.innerHTML = `<div><strong>${p.text}</strong><div class="small">${p.fr}</div></div><div><button data-i="${i}" class="playBtn">Play</button></div>`;
+>>   return el;
+>> }
+>> PHRASES.forEach((p,i)=>phrasesList.appendChild(makeCard(p,i)));
+>>
+>> function loadVoices(){
+>>   voices = speechSynthesis.getVoices() || [];
+>>   voiceSelect.innerHTML = '';
+>>   if(!voices.length){ voiceSelect.innerHTML = '<option>No voices found (try Refresh)</option>'; return; }
+>>   // prefer en-US voices first
+>>   const en = voices.filter(v => v.lang && v.lang.startsWith('en'));
+>>   const us = en.filter(v => v.lang.toLowerCase().includes('en-us') || /en_US/i.test(v.lang));
+>>   const list = us.length ? us.concat(en.filter(v=>!us.includes(v))) : en;
+>>   list.forEach(v => {
+>>     const opt = document.createElement('option');
+>>     opt.value = v.name;
+>>     opt.textContent = `${v.lang} — ${v.name}`;
+>>     voiceSelect.appendChild(opt);
+>>   });
+>> }
+>> speechSynthesis.onvoiceschanged = loadVoices;
+>> loadVoices();
+>>
+>> /* Play a phrase using speechSynthesis */
+>> function speakPhrase(text){
+>>   if(!('speechSynthesis' in window)){ alert('Speech Synthesis API non supportée par votre navigateur.'); return; }
+>>   speechSynthesis.cancel();
+>>   const u = new SpeechSynthesisUtterance(text);
+>>   u.rate = Number(rateControl.value);
+>>   u.volume = Number(volumeControl.value);
+>>   // try to pick a voice matching selection and preset
+>>   const sel = voiceSelect.value;
+>>   if(sel){
+>>     const v = voices.find(x => x.name === sel);
+>>     if(v) u.voice = v;
+>>   }
+>>   // adjust voice pitch/variant slightly based on accent preset (approximate)
+>>   const preset = accentPreset.value;
+>>   if(preset === 'ny'){ u.pitch = 0.95; u.rate *= 1.02; }
+>>   if(preset === 'ca'){ u.pitch = 1.05; u.rate *= 1.01; }
+>>   if(preset === 'southern'){ u.pitch = 0.9; u.rate *= 0.96; }
+>>   speechSynthesis.speak(u);
+>>   return new Promise(resolve => { u.onend = resolve; u.onerror = resolve; });
+>> }
+>>
+>> /* click handlers */
+>> document.body.addEventListener('click', async (e)=>{
+>>   if(e.target.matches('.playBtn')){
+>>     const i = Number(e.target.dataset.i);
+>>     currentIndex = i;
+>>     await speakPhrase(PHRASES[i].text);
+>>   }
+>> });
+>>
+>> btnPlayCurrent.addEventListener('click', ()=> speakPhrase(PHRASES[currentIndex].text));
+>>
+>> btnShuffle.addEventListener('click', async ()=>{
+>>   const keys = PHRASES.map((_,i)=>i).sort(()=>Math.random()-0.5);
+>>   for(const k of keys){
+>>     await speakPhrase(PHRASES[k].text);
+>>     // short pause to breathe between phrases
+>>     await new Promise(r=>setTimeout(r,350));
+>>   }
+>> });
+>>
+>> btnShadow.addEventListener('click', async ()=>{
+>>   shadowing = !shadowing;
+>>   btnShadow.textContent = shadowing? 'Stop Shadowing':'Shadow mode';
+>>   if(shadowing){
+>>     for(let i=currentIndex;i<PHRASES.length && shadowing;i++){
+>>       currentIndex = i;
+>>       await speakPhrase(PHRASES[i].text);
+>>       // 3 sec pause to shadow
+>>       await new Promise(r=>setTimeout(r,3000));
+>>     }
+>>     shadowing = false;
+>>     btnShadow.textContent = 'Shadow mode';
+>>   }
+>> });
+>>
+>> /* fallback note: if no en-US voices are available, users should install system voices (macOS/Windows) */
+>> </script>
+>> </body>
+>> </html>
+>>
